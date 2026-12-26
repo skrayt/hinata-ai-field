@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HINATA AI FIELD</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Dela+Gothic+One&display=swap">
+<style>
+:root{--leaf:#12352a;--paper:#f3f6ec;--hyuga:#f2c200;--soil:#8a4f2d;--sky:#2f6f9f;--ink:#16211c;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;line-height:1.8}
+h1,h2,.d{font-family:'Dela Gothic One','BIZ UDPGothic',sans-serif;font-weight:400;line-height:1.35}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:24px}
+</style>
+</head>
+<body>
+<style>
+header{background:var(--leaf);color:var(--paper);padding:20px 0 40px}
+.brand{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;margin-bottom:36px}
+h1{font-size:clamp(2.1rem,8.5vw,4.4rem);margin-bottom:16px}
+h1 em{font-style:normal;color:var(--hyuga)}
+.lead{max-width:34em;margin-bottom:32px}
+.field{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(112px,auto);gap:6px}
+.plot{padding:14px;color:#fff;border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.5;font-size:.85rem}
+.plot b{font-size:1.5rem}
+.agri{grid-column:span 4;grid-row:span 2;color:var(--ink);background:repeating-linear-gradient(115deg,#f2c200 0 22px,#e0b200 22px 26px)}
+.agri b{font-size:clamp(2rem,7vw,3.4rem)}
+.build{grid-column:span 2;background:var(--soil)}
+.fin{grid-column:span 2;background:var(--sky)}
+.it{grid-column:span 3;background:#3f7d4e}
+.you{grid-column:span 3;background:transparent;border:2px dashed var(--paper)}
+@media(max-width:520px){.agri{grid-column:span 6}.build,.fin,.it,.you{grid-column:span 3}}
+</style>
+<header><div class="wrap">
+<div class="brand"><span class="d">HINATA AI FIELD（仮称）</span><span>宮崎発・立ち上げ準備中</span></div>
+<h1>畑から始まる、<br><em>AIの専門家集団。</em></h1>
+<p class="lead">農業を主な事業にする宮崎で、建設業、金融、ITなど違う業種の専門家が集まります。それぞれの現場の仕事を、最初にAIと一緒に考えるコミュニティです。</p>
+<div class="field">
+<div class="plot agri"><b class="d">農業</b>中心の区画。作業記録、天候、出荷の判断をAIで扱う</div>
+<div class="plot build"><b class="d">建設</b>工程表、安全書類、現場写真</div>
+<div class="plot fin"><b class="d">金融</b>資金繰り、融資、補助金</div>
+<div class="plot it"><b class="d">IT</b>仕組みづくり、情報セキュリティ</div>
+<div class="plot you"><b class="d">あなた</b>次の区画はあなたの業種です</div>
+</div>
+</div></header>
+<style>
+.rules{list-style:none;counter-reset:r}
+.rules li{counter-increment:r;border-top:2px solid var(--leaf);padding:20px 0;display:grid;grid-template-columns:3rem 1fr;gap:12px}
+.rules li::before{content:counter(r);font-family:'Dela Gothic One',sans-serif;font-size:2rem;color:var(--soil);line-height:1.2}
+.rules b{display:block;font-size:1.15rem}
+</style>
+<section><div class="wrap">
+<h2>AIファーストの3つの約束</h2>
+<ol class="rules">
+<li><div><b>相談の前に、AIと下書きを作る</b>困りごとを文章にして、AIの案を持って集まります。</div></li>
+<li><div><b>現場の知識を、AIが読める形で残す</b>ベテランの判断や作業の手順を、文章と写真で記録します。</div></li>
+<li><div><b>成功した指示文も、失敗も共有する</b>ほかの業種の人が、自分の仕事で試せるようにします。</div></li>
+</ol>
+</div></section>
+<style>
+.cross{background:#fff}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:14px 6px;border-bottom:1px solid #cdd8c4;vertical-align:top}
+.note{font-size:.85rem;margin-top:12px}
+</style>
+<section class="cross"><div class="wrap">
+<h2>業種を越えると、できること</h2>
+<div class="scroll"><table>
+<tr><th>組み合わせ</th><th>一緒に取り組むテーマの例</th></tr>
+<tr><td><b>農業 × 建設</b></td><td>台風の前後に、ハウスや水路の点検箇所を写真と一覧で管理する</td></tr>
+<tr><td><b>農業 × 金融</b></td><td>収穫時期と支払い時期を並べて、資金が足りなくなる月を早く見つける</td></tr>
+<tr><td><b>建設 × IT</b></td><td>現場の日報を声で入力して、書類の下書きを自動で作る</td></tr>
+</table></div>
+<p class="note">上の表は、これから取り組むテーマの案です。</p>
+</div></section>
+<style>
+.join{background:var(--hyuga)}
+.join p{max-width:34em}
+.tag{display:inline-block;margin-top:20px;background:var(--leaf);color:var(--paper);padding:14px 22px;border-radius:4px;font-weight:700}
+footer{background:var(--leaf);color:var(--paper);padding:24px 0;font-size:.85rem}
+</style>
+<section class="join"><div class="wrap">
+<h2>最初の仲間を探します</h2>
+<p>AIの経験は問いません。自分の現場の仕事をよく知っていて、AIで変えたい作業が1つある人に参加してほしいと考えています。</p>
+<span class="tag">参加の受付は準備中です</span>
+</div></section>
+<footer><div class="wrap">HINATA AI FIELD（仮称）｜宮崎</div></footer>
+</body>
+</html>
