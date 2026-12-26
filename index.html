@@ -3,104 +3,114 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HINATA AI FIELD</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Dela+Gothic+One&display=swap">
+<title>HINATA AI FIELD（仮称）｜宮崎でAIを使う仲間募集</title>
+<meta name="description" content="宮崎でAIを仕事に使いたい仲間を募集しています。建設業と金融のメンバーが中心のコミュニティです。">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;500&family=Zen+Kaku+Gothic+New:wght@400;500;900&display=swap">
 <style>
-:root{--leaf:#12352a;--paper:#f3f6ec;--hyuga:#f2c200;--soil:#8a4f2d;--sky:#2f6f9f;--ink:#16211c;color-scheme:light}
+/* 日向の朝: 夜明け前の紺に太陽の光。本文は白地と細い線 */
+:root{--night:#0a1628;--white:#f7f8fa;--ink:#0f1b2d;--mute:#5b6678;--line:#dde1e8;--sun:#ffb224;--dawn:#ff6a3d;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--paper);color:var(--ink);font-family:'BIZ UDPGothic',sans-serif;line-height:1.8}
-h1,h2,.d{font-family:'Dela Gothic One','BIZ UDPGothic',sans-serif;font-weight:400;line-height:1.35}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-section{padding:56px 0}
-h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:24px}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--ink);font-family:'Zen Kaku Gothic New',sans-serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-weight:900;line-height:1.35;letter-spacing:.01em;font-feature-settings:"palt"}
+h2{font-size:clamp(1.7rem,6vw,2.8rem);margin-bottom:40px}
+.en{font-family:'Jost',sans-serif;font-weight:300;letter-spacing:.24em;font-size:.75rem;text-transform:uppercase;display:block;margin-bottom:8px}
+section{padding:96px 0}
+.btn{display:inline-flex;align-items:center;gap:32px;padding:16px 24px 16px 32px;border-radius:99px;background:linear-gradient(100deg,var(--sun),var(--dawn));color:var(--night);font-weight:900;text-decoration:none}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
 <style>
-header{background:var(--leaf);color:var(--paper);padding:20px 0 40px}
-.brand{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.9rem;margin-bottom:36px}
-h1{font-size:clamp(2.1rem,8.5vw,4.4rem);margin-bottom:16px}
-h1 em{font-style:normal;color:var(--hyuga)}
-.lead{max-width:34em;margin-bottom:32px}
- .go{margin-bottom:32px}
-.btn{display:inline-block;background:var(--hyuga);color:var(--ink);padding:14px 36px;border-radius:4px;font-weight:700;text-decoration:none}
-.btn:focus-visible{outline:3px solid var(--paper);outline-offset:3px}
-.field{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(112px,auto);gap:6px}
-.plot{padding:14px;color:#fff;border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;line-height:1.5;font-size:.85rem}
-.plot b{font-size:1.5rem}
-.build,.fin{grid-column:span 3;min-height:230px}
-.build{background:var(--soil)}
-.fin{background:var(--sky)}
-.build b,.fin b{font-size:clamp(2rem,7vw,3.4rem)}
-.you{grid-column:span 6;background:transparent;border:2px dashed var(--paper)}
+header{background:var(--night);color:#fff;position:relative;overflow:hidden}
+.sun{position:absolute;width:720px;height:720px;border-radius:50%;right:-380px;top:-300px;background:radial-gradient(circle,#ffd27a 0,var(--sun) 28%,var(--dawn) 48%,rgba(255,106,61,0) 70%);opacity:.9}
+.bar{position:relative;display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:24px;font-family:'Jost',sans-serif;font-weight:500;letter-spacing:.18em;font-size:.78rem}
+.bar small{font-family:'Zen Kaku Gothic New',sans-serif;letter-spacing:0;opacity:.75}
+.hero{position:relative;padding-top:128px;padding-bottom:104px}
+h1{font-size:clamp(2.5rem,11vw,6rem);line-height:1.22;margin-bottom:32px}
+h1 span{background:linear-gradient(100deg,var(--sun),var(--dawn));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:32em;color:#c5cddb;margin-bottom:40px}
 </style>
-<header><div class="wrap">
-<div class="brand"><span class="d">HINATA AI FIELD（仮称）</span><span>宮崎発・立ち上げ準備中</span></div>
-<h1>宮崎でAIを使う<br><em>仲間、募集中。</em></h1>
-<p class="lead">建設業と金融のメンバーが中心の、AIを仕事で使いたい人の集まりです。宮崎でAIを使ってみたい人は、業種も経験も問いません。</p>
-<p class="go"><a class="btn" href="#join">仲間になる</a></p>
-<div class="field">
-<div class="plot build"><b class="d">建設</b>工程表、安全書類、現場写真、見積もりをAIで扱う</div>
-<div class="plot fin"><b class="d">金融</b>資金繰り、融資、補助金、決算の読み方をAIで扱う</div>
-<div class="plot you"><b class="d">あなた</b>AIを使いたい宮崎の人なら、業種は問いません</div>
+<header>
+<div class="sun" aria-hidden="true"></div>
+<div class="wrap bar"><span>HINATA AI FIELD</span><small>仮称・準備中</small></div>
+<div class="wrap hero">
+<h1>宮崎で<br>AIを使う<br><span>仲間、募集中。</span></h1>
+<p>建設業と金融のメンバーが中心の、AIを仕事で使いたい人の集まりです。宮崎でAIを使ってみたい人は、業種も経験も問いません。</p>
+<a class="btn" href="#join">仲間になる<span aria-hidden="true">→</span></a>
 </div>
-</div></header>
+</header>
 <style>
-.rules{list-style:none;counter-reset:r}
-.rules li{counter-increment:r;border-top:2px solid var(--leaf);padding:20px 0;display:grid;grid-template-columns:3rem 1fr;gap:12px}
-.rules li::before{content:counter(r);font-family:'Dela Gothic One',sans-serif;font-size:2rem;color:var(--soil);line-height:1.2}
-.rules b{display:block;font-size:1.15rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;background:var(--night);color:#fff;gap:1px;border-top:1px solid #25344d;padding:0 max(0px,calc((100% - 1080px)/2))}
+.f{padding:56px 24px;background:var(--night);box-shadow:0 0 0 1px #25344d}
+.f svg{width:100%;max-width:220px;height:auto;display:block;margin-bottom:32px;fill:none;stroke:var(--sun);stroke-width:1.2}
+.f h3{font-size:clamp(1.8rem,6vw,2.6rem);margin-bottom:12px}
+.f p{color:#c5cddb;font-size:.95rem}
+.open{grid-column:1/-1;padding:32px 24px;text-align:center;box-shadow:0 0 0 1px #25344d;color:var(--sun);font-weight:500}
+@media(max-width:640px){.fields{grid-template-columns:1fr}}
 </style>
+<div class="fields">
+<div class="f"><svg viewBox="0 0 220 100" aria-hidden="true"><path d="M10 92H210M40 92V14M40 14H170M40 34L62 14M150 14V46M136 46H164V62H136ZM90 92V60H190V92M115 60V92M140 74V92M165 60V92"/></svg><span class="en">Construction</span><h3>建設</h3><p>工程表、安全書類、現場写真、見積もりをAIで扱います。</p></div>
+<div class="f"><svg viewBox="0 0 220 100" aria-hidden="true"><path d="M10 92H210M10 8V92M10 78L50 62L84 70L122 42L156 50L206 14M188 14H206V32"/><path d="M50 92V62M84 92V70M122 92V42M156 92V50" opacity=".4"/></svg><span class="en">Finance</span><h3>金融</h3><p>資金繰り、融資、補助金、決算の読み方をAIで扱います。</p></div>
+<div class="open">あなたの業種も歓迎します</div>
+</div>
 <style>
-.who ul{list-style:none}
-.who li{border-left:6px solid var(--hyuga);background:#fff;padding:14px 16px;margin-bottom:10px}
-.who b{display:block}
+.list{list-style:none;border-top:1px solid var(--ink)}
+.list li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 32px;padding:32px 0;border-bottom:1px solid var(--line)}
+.list h3{font-size:1.25rem}
+.list p{color:var(--mute)}
+@media(max-width:640px){.list li{grid-template-columns:1fr}}
 </style>
-<section class="who"><div class="wrap">
-<h2>こんな人を待っています</h2>
-<ul>
-<li><b>AIを使いたいが、何から始めるか分からない</b>仕事の困りごとを1つ話すところから始めます。</li>
-<li><b>書類づくりや集計の時間を減らしたい</b>日報、見積もり、報告書の下書きをAIで試します。</li>
-<li><b>AIを使っていて、使い方を人と共有したい</b>うまくいった指示文と失敗を持ち寄ります。</li>
+<section><div class="wrap">
+<h2><span class="en">Who</span>こんな人を待っています</h2>
+<ul class="list">
+<li><h3>AIを使いたいが、何から始めるか分からない</h3><p>仕事の困りごとを1つ話すところから始めます。</p></li>
+<li><h3>書類づくりや集計の時間を減らしたい</h3><p>日報、見積もり、報告書の下書きをAIで試します。</p></li>
+<li><h3>AIを使っていて、使い方を人と共有したい</h3><p>うまくいった指示文と失敗を持ち寄ります。</p></li>
 </ul>
 </div></section>
-<section><div class="wrap">
-<h2>AIファーストの3つの約束</h2>
-<ol class="rules">
-<li><div><b>相談の前に、AIと下書きを作る</b>困りごとを文章にして、AIの案を持って集まります。</div></li>
-<li><div><b>現場の知識を、AIが読める形で残す</b>ベテランの判断や作業の手順を、文章と写真で記録します。</div></li>
-<li><div><b>成功した指示文も、失敗も共有する</b>ほかの業種の人が、自分の仕事で試せるようにします。</div></li>
-</ol>
-</div></section>
 <style>
-.cross{background:#fff}
-.scroll{overflow-x:auto}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:14px 6px;border-bottom:1px solid #cdd8c4;vertical-align:top}
-.note{font-size:.85rem;margin-top:12px}
+.rules{background:#fff}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:48px 32px}
+.three b{display:block;font-family:'Jost',sans-serif;font-weight:300;font-size:4.5rem;line-height:1;color:var(--dawn);border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:20px}
+.three h3{font-size:1.2rem;margin-bottom:8px}
+.three p{color:var(--mute)}
 </style>
-<section class="cross"><div class="wrap">
-<h2>建設と金融で、取り組むこと</h2>
-<div class="scroll"><table>
-<tr><th>組み合わせ</th><th>一緒に取り組むテーマの例</th></tr>
-<tr><td><b>建設<br>× 金融</b></td><td>工事の工程と入出金の予定を並べて、資金が足りなくなる月を早く見つける</td></tr>
-<tr><td><b>建設<br>× 農業</b></td><td>台風の前後に、ハウスや水路の点検箇所を写真と一覧で管理する</td></tr>
-<tr><td><b>金融<br>× 農業</b></td><td>収穫時期と返済時期を並べて、農家の資金計画の下書きを作る</td></tr>
-</table></div>
-<p class="note">上の表は、これから取り組むテーマの案です。</p>
+<section class="rules"><div class="wrap">
+<h2><span class="en">AI First</span>AIファーストの3つの約束</h2>
+<div class="three">
+<div><b>1</b><h3>相談の前に、AIと下書きを作る</h3><p>困りごとを文章にして、AIの案を持って集まります。</p></div>
+<div><b>2</b><h3>現場の知識を、AIが読める形で残す</h3><p>ベテランの判断や作業の手順を、文章と写真で記録します。</p></div>
+<div><b>3</b><h3>成功した指示文も、失敗も共有する</h3><p>ほかの業種の人が、自分の仕事で試せるようにします。</p></div>
+</div>
 </div></section>
 <style>
-.join{background:var(--hyuga)}
-.join p{max-width:34em}
-.tag{display:inline-block;margin-top:20px;background:var(--leaf);color:var(--paper);padding:14px 22px;border-radius:4px;font-weight:700}
-footer{background:var(--leaf);color:var(--paper);padding:24px 0;font-size:.85rem}
+.pair{font-family:'Jost','Zen Kaku Gothic New',sans-serif;font-weight:500;color:var(--dawn);letter-spacing:.06em}
+.note{font-size:.85rem;color:var(--mute);margin-top:16px}
+</style>
+<section><div class="wrap">
+<h2><span class="en">Themes</span>建設と金融で、<br>取り組むこと</h2>
+<ul class="list">
+<li><h3 class="pair">建設 × 金融</h3><p>工事の工程と入出金の予定を並べて、資金が足りなくなる月を早く見つける</p></li>
+<li><h3 class="pair">建設 × 農業</h3><p>台風の前後に、ハウスや水路の点検箇所を写真と一覧で管理する</p></li>
+<li><h3 class="pair">金融 × 農業</h3><p>収穫時期と返済時期を並べて、農家の資金計画の下書きを作る</p></li>
+</ul>
+<p class="note">農業は宮崎の主要産業です。上の3つは、これから取り組むテーマの案です。</p>
+</div></section>
+<style>
+.join{background:linear-gradient(160deg,var(--sun),var(--dawn));color:var(--night)}
+.send{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:32px 0}
+.send div{background:rgba(255,255,255,.9);border-radius:16px;padding:24px;font-weight:900;font-size:1.15rem}
+.wait{display:inline-block;background:var(--night);color:#fff;padding:16px 32px;border-radius:99px;font-weight:900}
+footer{background:var(--night);color:#8f9bb0;padding:40px 0;font-size:.82rem}
 </style>
 <section class="join" id="join"><div class="wrap">
-<h2>仲間になるには</h2>
-<p>宮崎に住んでいる人、宮崎で働いている人が対象です。AIの経験は問いません。</p>
-<p>受付が始まったら、次の2つを送ってください。</p>
-<p><b>1. 今の仕事<br>2. AIで楽にしたい作業を1つ</b></p>
-<span class="tag">参加の受付は準備中です</span>
+<h2><span class="en">Join us</span>仲間になるには</h2>
+<p>宮崎に住んでいる人、宮崎で働いている人が対象です。AIの経験は問いません。受付が始まったら、次の2つを送ってください。</p>
+<div class="send"><div>今の仕事</div><div>AIで楽にしたい作業を1つ</div></div>
+<span class="wait">参加の受付は準備中です</span>
 </div></section>
 <footer><div class="wrap">HINATA AI FIELD（仮称）｜宮崎</div></footer>
 </body>
